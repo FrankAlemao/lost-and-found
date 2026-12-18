@@ -1,0 +1,8 @@
+node_modules/
+.vscode/
+.env
+.env.*
+!.env.example
+data.json
+uploads/
+npm-debug.log*

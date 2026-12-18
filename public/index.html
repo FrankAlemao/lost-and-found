@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lostfound | Global Lost & Found Registry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="logo">LOST<span>FOUND</span> <div class="logo-accent-dot"></div></div>
+        <ul class="nav-links">
+            <li><a onclick="switchView('home')" class="active" id="nav-home">Home</a></li>
+            <li><a onclick="switchView('report')" id="nav-report">Report Item</a></li>
+            <li><a onclick="switchView('lost')" id="nav-lost">Lost Gallery</a></li>
+            <li><a onclick="switchView('found')" id="nav-found">Found Gallery</a></li>
+            <li><a onclick="switchView('developers')" id="nav-developers">The Team</a></li>
+        </ul>
+    </nav>
+
+    <!-- 1. HOME VIEW -->
+    <section id="home" class="view-section active">
+        <div class="hero">
+            <div class="hero-slideshow" id="heroSlideshow">
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1920&q=80')"></div>
+                <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1920&q=80')"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="animate-title">REUNITING <span>WHAT'S LOST</span></h1>
+                <p class="animate-subtitle">An elite verification portal for precious belongings and valuables.</p>
+                <button class="btn-luxury animate-btn" onclick="switchView('report')">File a Report</button>
+            </div>
+        </div>
+
+        <div style="display:flex; justify-content:space-around; background:#121212; border-top:1px solid var(--border); border-bottom:1px solid var(--border); padding:30px 10%; text-align:center; flex-wrap:wrap; gap:20px;">
+            <div>
+                <h3 class="stat-number" data-target="1420" data-suffix="+" style="color:var(--accent); font-size:1.8rem; font-weight:300;">0</h3>
+                <p style="color:var(--text-muted); font-size:0.8rem; letter-spacing:1px; margin-top:5px;">VALUABLES ARCHIVED</p>
+            </div>
+            <div>
+                <h3 class="stat-number" data-target="98.4" data-decimals="1" data-suffix="%" style="color:var(--accent); font-size:1.8rem; font-weight:300;">0</h3>
+                <p style="color:var(--text-muted); font-size:0.8rem; letter-spacing:1px; margin-top:5px;">RECOVERY RATE</p>
+            </div>
+            <div>
+                <h3 class="stat-number" data-target="24" data-suffix=" / 7" style="color:var(--accent); font-size:1.8rem; font-weight:300;">0</h3>
+                <p style="color:var(--text-muted); font-size:0.8rem; letter-spacing:1px; margin-top:5px;">SECURE CLOUD SYNC</p>
+            </div>
+        </div>
+
+        <div style="max-width:1000px; margin:80px auto; padding:0 20px; text-align:center;">
+            <h2 style="margin-bottom:10px;">The Verification Protocol</h2>
+            <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:50px; letter-spacing:1px;">Three seamless steps to secure or recover your possessions.</p>
+            <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:30px;">
+                <div class="protocol-card">
+                    <span style="color:var(--accent); font-size:1.5rem; font-weight:300;">01</span>
+                    <h3 style="margin:15px 0 10px; font-weight:400; font-size:1.1rem; letter-spacing:1px;">Log the Asset</h3>
+                    <p style="color:var(--text-muted); font-size:0.85rem; line-height:1.5;">Submit detailed descriptions, serial codes, and high-resolution photographs into our encrypted cloud register.</p>
+                </div>
+                <div class="protocol-card">
+                    <span style="color:var(--accent); font-size:1.5rem; font-weight:300;">02</span>
+                    <h3 style="margin:15px 0 10px; font-weight:400; font-size:1.1rem; letter-spacing:1px;">Global Indexing</h3>
+                    <p style="color:var(--text-muted); font-size:0.85rem; line-height:1.5;">Your entry is instantly indexed across lost and found inventories for fast matching and cross-verification.</p>
+                </div>
+                <div class="protocol-card">
+                    <span style="color:var(--accent); font-size:1.5rem; font-weight:300;">03</span>
+                    <h3 style="margin:15px 0 10px; font-weight:400; font-size:1.1rem; letter-spacing:1px;">Reunion & Claim</h3>
+                    <p style="color:var(--text-muted); font-size:0.85rem; line-height:1.5;">Connect with finders or owners securely and coordinate the return of your valuable asset with complete peace of mind.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. REPORT VIEW -->
+    <section id="report" class="view-section">
+        <div class="container">
+            <h2>Registry Entry Form</h2>
+            <form id="itemForm">
+                <select id="type" required>
+                    <option value="Lost">Lost Valuables</option>
+                    <option value="Found">Found Valuables</option>
+                </select>
+                <input type="text" id="title" placeholder="Item Designation (e.g. Platinum Rolex, Leather Briefcase)" required>
+                <textarea id="description" placeholder="Specify distinct attributes, serial codes, or location coordinates..." rows="4" required></textarea>
+                
+                <div style="display:flex; flex-direction:column; gap:8px;">
+                    <label style="font-size:0.75rem; color:var(--text-muted); letter-spacing:1px;">PREFERRED CONTACT METHOD</label>
+                    <select id="contactType" onchange="toggleContactInput()" style="background:#080808; border:1px solid var(--border); padding:12px; color:var(--text-main);">
+                        <option value="phone">WhatsApp / Phone Number (International)</option>
+                        <option value="email">Email Address</option>
+                    </select>
+                    
+                    <input type="tel" id="phoneNumberInput" placeholder="e.g. +91 9876543210 or +44 7911 123456" style="background:#080808; border:1px solid var(--border); padding:12px; color:var(--text-main);">
+                    <input type="email" id="emailInput" placeholder="Enter email address (e.g. name@example.com)" style="display:none; background:#080808; border:1px solid var(--border); padding:12px; color:var(--text-main);">
+                </div>
+
+                <input type="file" id="image" accept="image/*" required>
+                <button type="submit" id="submitBtn" class="btn-luxury" style="width:100%; margin-top:10px;">Transmit Entry</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 3. LOST ITEMS VIEW -->
+    <section id="lost" class="view-section">
+        <h2 style="margin-top: 20px;">Missing Property Registry</h2>
+        <div class="filter-toolbar">
+            <input type="text" id="searchLost" placeholder="🔍 Search missing items by keyword..." oninput="applyFilters('lost')">
+            <select id="sortLost" onchange="applyFilters('lost')">
+                <option value="latest">Sort: Latest (Newest)</option>
+                <option value="oldest">Sort: Oldest</option>
+            </select>
+            <select id="yearLost" onchange="applyFilters('lost')">
+                <option value="all">All Years</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+            </select>
+        </div>
+        <div id="lostList" class="item-grid"></div>
+    </section>
+
+    <!-- 4. FOUND ITEMS VIEW -->
+    <section id="found" class="view-section">
+        <h2 style="margin-top: 20px;">Recovered Property Inventory</h2>
+        <div class="filter-toolbar">
+            <input type="text" id="searchFound" placeholder="🔍 Search recovered items by keyword..." oninput="applyFilters('found')">
+            <select id="sortFound" onchange="applyFilters('found')">
+                <option value="latest">Sort: Latest (Newest)</option>
+                <option value="oldest">Sort: Oldest</option>
+            </select>
+            <select id="yearFound" onchange="applyFilters('found')">
+                <option value="all">All Years</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+            </select>
+        </div>
+        <div id="foundList" class="item-grid"></div>
+    </section>
+
+    <!-- 5. DEVELOPERS VIEW (THE TEAM) -->
+    <section id="developers" class="view-section">
+        <div class="dev-container">
+            <h2>Architects & Engineers</h2>
+            <p style="color:var(--text-muted); letter-spacing: 1px;">Designed & Deployed by Group Scholars</p>
+            <div class="dev-grid">
+                <div class="dev-card"><h4>Developer 1</h4><span>Atmaram A Naik</span></div>
+                <div class="dev-card"><h4>Developer 2</h4><span>Brohan S Kalangutkar</span></div>
+                <div class="dev-card"><h4>Developer 3</h4><span>Frank Alemao</span></div>
+                <div class="dev-card"><h4>Developer 4</h4><span>Kaushal C Parab</span></div>
+                <div class="dev-card"><h4>Developer 5</h4><span>Pranal P Maldar</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. SECURE DEVELOPER VAULT -->
+    <section id="vault" class="view-section">
+        <div id="pinScreen" class="pin-box">
+            <h2>Developer Authorization</h2>
+            <p style="color:var(--text-muted); font-size:0.85rem; margin-bottom:20px;">Enter 4-digit security PIN to access administrative dashboard.</p>
+            <input type="password" id="pinInput" placeholder="••••" maxlength="4" style="text-align:center; font-size:1.5rem; letter-spacing:10px; margin-bottom:20px;">
+            <button class="btn-luxury" onclick="verifyPin()" style="width:100%;">Authorize</button>
+        </div>
+
+        <div id="adminDashboard" style="display:none; padding: 20px 5%;">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:10px;">
+                <h2>Administrative Control Panel</h2>
+                <button class="btn-luxury" onclick="switchView('home')" style="font-size:0.7rem; padding:8px 15px;">Exit Vault</button>
+            </div>
+            
+            <div class="filter-toolbar" style="max-width:100%; margin: 10px 0 20px 0;">
+                <input type="text" id="searchVault" placeholder="🔍 Search all database records..." oninput="applyFilters('vault')">
+                <select id="catVault" onchange="applyFilters('vault')">
+                    <option value="all">Category: All</option>
+                    <option value="Lost">Category: Lost Only</option>
+                    <option value="Found">Category: Found Only</option>
+                </select>
+                <select id="sortVault" onchange="applyFilters('vault')">
+                    <option value="latest">Sort: Latest (Newest)</option>
+                    <option value="oldest">Sort: Oldest</option>
+                </select>
+                <select id="yearVault" onchange="applyFilters('vault')">
+                    <option value="all">All Years</option>
+                    <option value="2026">2026</option>
+                    <option value="2025">2025</option>
+                </select>
+            </div>
+
+            <div id="adminList" class="item-grid"></div>
+        </div>
+    </section>
+
+    <!-- Luxury Item Details Zoom Modal (Cleaned up: No user claim button) -->
+    <div id="itemModal" class="modal-overlay" onclick="closeModal()">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <img id="modalImg" src="" alt="Item Image" style="width:100%; height:280px; object-fit:cover; border:1px solid var(--border);">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:5px;">
+                <span id="modalBadge" class="badge"></span>
+                <span id="modalDate" class="date-stamp"></span>
+            </div>
+            <h2 id="modalTitle" style="text-align:left; font-size:1.5rem; margin:0; word-break:break-word;"></h2>
+            <p id="modalDesc" style="color:var(--text-main); font-size:0.95rem; line-height:1.6; word-break:break-word; white-space:pre-wrap;"></p>
+            <div id="modalContactArea" style="margin-top:10px;"></div>
+        </div>
+    </div>
+
+    <footer style="text-align:center; padding:30px; color:var(--text-muted); font-size:0.75rem; border-top:1px solid var(--border); margin-top:50px;">
+        Lostfound System &copy; 2026. All rights reserved<span id="secretTrigger" style="cursor:default; color:inherit;">.</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
