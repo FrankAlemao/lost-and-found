@@ -10,7 +10,7 @@ A Node.js and Express website for reporting, browsing, and managing lost and fou
    npm install
    ```
 
-2. Optionally copy `.env.example` to `.env` and configure Azure Storage or Application Insights.
+2. Optionally copy `.env.example` to `.env` and configure Azure Storage.
 
 3. Start the website:
 
@@ -26,4 +26,3 @@ Without Azure Storage configuration, records are saved in the local `data.json` 
 
 - `PORT`: HTTP port, defaults to `3000`.
 - `AZURE_STORAGE_CONNECTION_STRING`: Optional Azure Blob Storage connection string.
-- `APPLICATIONINSIGHTS_CONNECTION_STRING`: Optional Azure Application Insights connection string.
